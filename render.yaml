@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: employee-management-system
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DATABASE
+        value: employee_db
